@@ -12,12 +12,12 @@
     "overlay_alpha": 100
   },
   "fonts": {
-    "ginto_bold": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
-    "ginto_medium": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
-    "ginto_regular": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
-    "whitney_bold": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
-    "whitney_medium": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
-    "whitney_semibold": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf"
+    "ginto_bold": "https://github.com/floordweller/jine-theme/raw/refs/heads/main/PixelMplus10-Regular.ttf",
+    "ginto_medium": "https://github.com/floordweller/jine-theme/raw/refs/heads/main/PixelMplus10-Regular.ttf",
+    "ginto_regular": "https://github.com/floordweller/jine-theme/raw/refs/heads/main/PixelMplus10-Regular.ttf",
+    "whitney_bold": "https://github.com/floordweller/jine-theme/raw/refs/heads/main/PixelMplus10-Regular.ttf",
+    "whitney_medium": "https://github.com/floordweller/jine-theme/raw/refs/heads/main/PixelMplus10-Regular.ttf",
+    "whitney_semibold": "https://github.com/floordweller/jine-theme/raw/refs/heads/main/PixelMplus10-Regular.ttf"
   },
   "simple_colors": {
     "background": 15560945,
