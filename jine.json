@@ -3,7 +3,7 @@
     "author": "You",
     "version": "1.0.0",
     "name": "JINE - Needy Streamer Overload",
-    "updater": "YOUR_RAW_GITHUB_URL_TO_THIS_JSON.json",
+    "updater": "https://raw.githubusercontent.com/floordweller/jine-theme/refs/heads/main/jine.json",
     "transparency_mode": 3
   },
   "background": {
