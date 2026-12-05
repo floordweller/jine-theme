@@ -1,0 +1,33 @@
+{
+  "manifest": {
+    "author": "You",
+    "version": "1.0.0",
+    "name": "JINE - Needy Streamer Overload",
+    "updater": "YOUR_RAW_GITHUB_URL_TO_THIS_JSON.json",
+    "transparency_mode": 3
+  },
+  "background": {
+    "url": "YOUR_RAW_GITHUB_URL_TO_BG_PNG.png",
+    "blur_radius": 0,
+    "overlay_alpha": 100
+  },
+  "fonts": {
+    "ginto_bold": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
+    "ginto_medium": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
+    "ginto_regular": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
+    "whitney_bold": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
+    "whitney_medium": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf",
+    "whitney_semibold": "YOUR_RAW_GITHUB_URL_TO_PIXELMPLUS_FONT.ttf"
+  },
+  "simple_colors": {
+    "background": 15560945,
+    "background_secondary": 15560945,
+    "statusbar": 0,
+    "mention_highlight": 1228541514,
+    "active_channel": 27207,
+    "accent": 27207
+  },
+  "colors": {},
+  "drawable_tints": {},
+  "raws": {}
+}
