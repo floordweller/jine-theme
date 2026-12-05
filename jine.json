@@ -7,7 +7,7 @@
     "transparency_mode": 3
   },
   "background": {
-    "url": "YOUR_RAW_GITHUB_URL_TO_BG_PNG.png",
+    "url": "https://raw.githubusercontent.com/floordweller/jine-theme/main/pinkclooudJINEBG.png",
     "blur_radius": 0,
     "overlay_alpha": 100
   },
